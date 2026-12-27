@@ -1,270 +1,477 @@
 <!DOCTYPE html>
-<html lang="pt-AO">
+<html lang="pt-MZ">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Faça o seu bebé comer com prazer | 35 Receitas</title>
-  <meta name="description" content="35 receitas nutritivas, fáceis e com ingredientes do mercado angolano para bebés dos 6 aos 24 meses.">
-  <meta property="og:title" content="Faça o seu bebé comer com prazer">
-  <meta property="og:description" content="35 receitas nutritivas com ingredientes do mercado angolano.">
-  <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary_large_image">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papinhas para o teu Bebé — Guia Prático de Receitas (Moçambique)</title>
+    <meta name="description" content="Guia Prático de Receitas Nutritivas e Variadas para Bebés (6 a 24 meses) feito com ingredientes fáceis do mercado moçambicano.">
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            cream: '#FFF8F0',
-            'brand-red': '#E11D48',
-            sun: '#FACC15',
-            wine: '#6B122A',
-            'wine-deep': '#4A0B1C',
-            'pink-soft': '#FCE7F3',
-            'yellow-soft': '#FEF9C3',
-            cta: '#16A34A',
-          }
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Meta Pixel Code -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '1899124961131100');
+        fbq('track', 'PageView');
+    </script>
+    <noscript>
+        <img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=1899124961131100&ev=PageView&noscript=1"/>
+    </noscript>
+    <!-- End Meta Pixel Code -->
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        cream: '#FFFBF5',
+                        sage: {
+                            50: '#F2F8F4',
+                            100: '#E0F0E5',
+                            600: '#2E7D4F',
+                            700: '#23633D',
+                            800: '#1B4D30',
+                        },
+                        warm: {
+                            500: '#F97316',
+                            600: '#EA580C',
+                            700: '#C2410C',
+                        }
+                    }
+                }
+            }
         }
-      }
-    }
-  </script>
+    </script>
 
-  <!-- Google Fonts: Fredoka (headings) & Inter (body) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FFFBF5;
+            color: #1F2937;
+            overflow-x: hidden;
+        }
 
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+        /* Animação suave de destaque nos botões principais */
+        @keyframes pulse-soft {
+            0%, 100% { transform: scale(1); box-shadow: 0 10px 25px -5px rgba(234, 88, 12, 0.45); }
+            50% { transform: scale(1.02); box-shadow: 0 18px 30px -5px rgba(234, 88, 12, 0.55); }
+        }
+        .btn-pulse {
+            animation: pulse-soft 2.2s infinite ease-in-out;
+        }
 
-  <!-- Facebook Pixel Code -->
-  <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1899124961131100');
-    fbq('track', 'PageView');
-  </script>
-  <noscript>
-    <img height="1" width="1" style="display:none"
-      src="https://www.facebook.com/tr?id=1899124961131100&ev=PageView&noscript=1"/>
-  </noscript>
-  <!-- End Facebook Pixel Code -->
-
-  <!-- CloudVTurb Pitchy Player Script -->
-  <script type="text/javascript">
-    (function() {
-      var s = document.createElement("script");
-      s.src = "https://dash.cloudvturb.online/v1/p/vsl_1798211103229.js";
-      s.async = true;
-      document.head.appendChild(s);
-    })();
-  </script>
-
-  <style>
-    body {
-      font-family: 'Inter', sans-serif;
-    }
-    h1, h2 {
-      font-family: 'Fredoka', 'Inter', sans-serif;
-    }
-  </style>
+        /* Accordion FAQ */
+        details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+        details[open] .faq-chevron {
+            transform: rotate(180deg);
+        }
+    </style>
 </head>
-<body class="bg-cream antialiased">
+<body class="antialiased selection:bg-warm-500/20 selection:text-warm-700">
 
-  <main class="relative min-h-screen overflow-hidden bg-cream">
-    <!-- Elementos decorativos de fundo -->
-    <div class="pointer-events-none absolute -left-16 -top-16 h-32 w-48 rounded-full bg-brand-red"></div>
-    <div class="pointer-events-none absolute -bottom-24 -left-10 h-40 w-[130%] -rotate-3 rounded-[50%] bg-brand-red"></div>
-
-    <div class="relative mx-auto max-w-[1024px] px-4 pb-28 pt-6 text-center md:px-6">
-      <!-- Selo superior -->
-      <div class="inline-flex items-center gap-2 rounded-full bg-sun px-5 py-2 text-sm font-bold text-wine-deep shadow-sm md:gap-3 md:px-6 md:text-2xl">
-        <i data-lucide="baby" class="h-5 w-5 md:h-8 md:w-8"></i>
-        PARA BEBÉS DOS 6 AOS 24 MESES
-      </div>
-
-      <!-- Headline -->
-      <h1 class="mt-4 font-extrabold leading-none tracking-tight text-wine-deep">
-        <span class="block text-4xl sm:text-5xl md:text-7xl">Faça o seu bebé</span>
-        <span class="mt-3 inline-block rounded-full bg-wine px-6 pb-2 pt-3 text-4xl text-cream shadow-md sm:text-5xl md:px-10 md:text-7xl">
-          comer com <span class="text-sun">prazer!</span>
-        </span>
-      </h1>
-
-      <!-- Subtítulo -->
-      <p class="mx-auto mt-5 max-w-3xl text-lg font-semibold leading-snug text-wine-deep sm:text-xl md:text-3xl">
-        35 receitas nutritivas, fáceis e com ingredientes do mercado
-        <span class="underline decoration-sun decoration-4 underline-offset-8">angolano.</span>
-      </p>
-
-      <!-- Vídeo CloudVTurb (vsl_1798211103229) -->
-      <div class="mx-auto mt-8 overflow-hidden rounded-3xl border-4 border-cream shadow-2xl">
-        <pitchy-player
-          id="vid-vsl_1798211103229"
-          data-vertical="false"
-          data-poster="https://scripts.cloudvturb.site/videos/vsl_1798211103229/poster.jpg"
-          style="display: block; margin: 0 auto; width: 100%;"
-        >
-          <div class="cvt-placeholder" style="position: relative; width: 100%; padding: 56.25% 0 0; z-index: 0; background-color: black;">
-            <img
-              class="thumbnail-image"
-              src="https://scripts.cloudvturb.site/videos/vsl_1798211103229/poster.jpg"
-              alt="Vídeo - Faça o seu bebé comer com prazer"
-              style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block; z-index: 1;"
-            >
-          </div>
-        </pitchy-player>
-      </div>
-
-      <!-- Separador Depoimentos -->
-      <div class="mt-10 flex items-center gap-3 md:gap-4">
-        <div class="h-0.5 flex-1 bg-brand-red"></div>
-        <h2 class="rounded-full bg-brand-red px-5 py-2 text-lg font-bold text-cream shadow-sm md:px-6 md:text-3xl">
-          O que dizem outras mães?
-        </h2>
-        <div class="h-0.5 flex-1 bg-brand-red"></div>
-      </div>
-
-      <!-- Cards de Depoimentos -->
-      <div class="mt-6 grid gap-4 md:grid-cols-3">
-        <!-- Telma M. -->
-        <div class="rounded-3xl bg-pink-soft p-5 shadow-sm transition-transform hover:-translate-y-1">
-          <div class="flex items-center gap-4">
-            <img
-              src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=256&q=80"
-              onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Telma+M&background=6B122A&color=FFF8F0&size=160';"
-              alt="Telma M."
-              loading="lazy"
-              width="80"
-              height="80"
-              class="h-20 w-20 rounded-full object-cover shadow-sm"
-            >
-            <div class="text-left">
-              <div class="text-xl font-semibold text-wine-deep">Telma M.</div>
-              <div class="flex text-sun">
-                <i data-lucide="star" class="h-5 w-5 fill-current"></i>
-                <i data-lucide="star" class="h-5 w-5 fill-current"></i>
-                <i data-lucide="star" class="h-5 w-5 fill-current"></i>
-                <i data-lucide="star" class="h-5 w-5 fill-current"></i>
-                <i data-lucide="star" class="h-5 w-5 fill-current"></i>
-              </div>
-            </div>
-          </div>
-          <p class="mt-3 text-lg leading-tight text-wine-deep md:text-xl">“Finalmente meu bebé começou a comer bem!”</p>
+    <!-- ==================== 1. BARRA SUPERIOR DE AVISO ==================== -->
+    <div class="bg-sage-800 text-white text-center py-2.5 px-4 sticky top-0 z-40 shadow-md">
+        <div class="max-w-3xl mx-auto flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide">
+            <span class="inline-block w-2 h-2 rounded-full bg-amber-300 animate-ping"></span>
+            <span>Acesso imediato no telemóvel • Pagamento via M-Pesa e e-Mola</span>
         </div>
-
-        <!-- Inês C. -->
-        <div class="rounded-3xl bg-yellow-soft p-5 shadow-sm transition-transform hover:-translate-y-1">
-          <div class="flex items-center gap-4">
-            <img
-              src="https://images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&w=256&q=80"
-              onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Ines+C&background=E11D48&color=FFF8F0&size=160';"
-              alt="Inês C."
-              loading="lazy"
-              width="80"
-              height="80"
-              class="h-20 w-20 rounded-full object-cover shadow-sm"
-            >
-            <div class="text-left">
-              <div class="text-xl font-semibold text-wine-deep">Inês C.</div>
-              <div class="flex text-sun">
-                <i data-lucide="star" class="h-5 w-5 fill-current"></i>
-                <i data-lucide="star" class="h-5 w-5 fill-current"></i>
-                <i data-lucide="star" class="h-5 w-5 fill-current"></i>
-                <i data-lucide="star" class="h-5 w-5 fill-current"></i>
-                <i data-lucide="star" class="h-5 w-5 fill-current"></i>
-              </div>
-            </div>
-          </div>
-          <p class="mt-3 text-lg leading-tight text-wine-deep md:text-xl">“Receitas simples, baratas e que realmente funcionam.”</p>
-        </div>
-
-        <!-- Lídia S. -->
-        <div class="rounded-3xl bg-pink-soft p-5 shadow-sm transition-transform hover:-translate-y-1">
-          <div class="flex items-center gap-4">
-            <img
-              src="https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?auto=format&fit=crop&w=256&q=80"
-              onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Lidia+S&background=6B122A&color=FFF8F0&size=160';"
-              alt="Lídia S."
-              loading="lazy"
-              width="80"
-              height="80"
-              class="h-20 w-20 rounded-full object-cover shadow-sm"
-            >
-            <div class="text-left">
-              <div class="text-xl font-semibold text-wine-deep">Lídia S.</div>
-              <div class="flex text-sun">
-                <i data-lucide="star" class="h-5 w-5 fill-current"></i>
-                <i data-lucide="star" class="h-5 w-5 fill-current"></i>
-                <i data-lucide="star" class="h-5 w-5 fill-current"></i>
-                <i data-lucide="star" class="h-5 w-5 fill-current"></i>
-                <i data-lucide="star" class="h-5 w-5 fill-current"></i>
-              </div>
-            </div>
-          </div>
-          <p class="mt-3 text-lg leading-tight text-wine-deep md:text-xl">“Variei o cardápio e meu filho agora come de tudo!”</p>
-        </div>
-      </div>
-
-      <!-- Caixa de Oferta -->
-      <div class="mx-auto mt-10 max-w-[850px] rounded-3xl bg-yellow-soft px-6 py-5 shadow-sm">
-        <div class="text-base font-semibold text-wine-deep md:text-2xl">Oferta especial · pagamento único</div>
-        <div class="mt-1 flex flex-wrap items-baseline justify-center gap-3 text-wine-deep">
-          <span class="text-lg md:text-3xl">De <span class="line-through decoration-brand-red decoration-2">6.500 Kz</span></span>
-          <span class="text-lg md:text-3xl">por apenas</span>
-          <span class="text-5xl font-extrabold text-brand-red md:text-7xl">3.500 Kz</span>
-        </div>
-      </div>
-
-      <!-- Botão CTA -->
-      <a
-        href="https://pay.tutora.co.mz/8e43a046375d4695be2ac81127d7bd5f"
-        target="_blank"
-        rel="noopener noreferrer"
-        onclick="if(typeof fbq==='function'){fbq('track','InitiateCheckout',{value:3500,currency:'AOA'});}"
-        class="mx-auto mt-6 flex max-w-[850px] items-center justify-center gap-3 rounded-full bg-cta px-6 py-5 text-xl font-bold text-cream shadow-xl transition-transform hover:scale-[1.02] active:scale-[0.99] sm:text-2xl md:gap-4 md:text-4xl"
-      >
-        <i data-lucide="shopping-cart" class="h-7 w-7 md:h-11 md:w-11"></i>
-        Quero as receitas agora
-        <i data-lucide="arrow-right" class="h-7 w-7 md:h-11 md:w-11"></i>
-      </a>
-
-      <!-- Selos de Segurança -->
-      <div class="mt-6 flex flex-wrap items-center justify-center gap-6 text-left text-base leading-tight text-wine-deep md:text-xl">
-        <div class="flex items-center gap-2">
-          <i data-lucide="zap" class="h-8 w-8 fill-current"></i>
-          <span>Acesso<br>imediato</span>
-        </div>
-        <div class="hidden h-10 w-px bg-wine-deep/40 md:block"></div>
-        <div class="flex items-center gap-2">
-          <i data-lucide="lock" class="h-8 w-8"></i>
-          <span>Compra segura<br>e rápida</span>
-        </div>
-      </div>
-
-      <!-- Garantia de 7 dias -->
-      <div class="mx-auto mt-8 flex max-w-[850px] items-center gap-4 rounded-3xl border-2 border-dashed border-wine-deep/40 bg-pink-soft p-5 text-left text-wine-deep">
-        <i data-lucide="shield-check" class="h-12 w-12 shrink-0 text-brand-red md:h-16 md:w-16"></i>
-        <div>
-          <div class="text-lg font-bold md:text-2xl">Garantia incondicional de 7 dias</div>
-          <p class="mt-1 text-sm leading-snug md:text-lg">
-            Se não ficar satisfeita ou o seu bebé não aceitar as receitas, devolvemos 100% do seu dinheiro, sem complicações.
-          </p>
-        </div>
-      </div>
     </div>
-  </main>
 
-  <script>
-    lucide.createIcons();
-  </script>
+    <!-- ==================== 2. HERO + HEADLINE + MINI VSL ==================== -->
+    <header class="pt-7 pb-10 px-4 sm:px-6">
+        <div class="max-w-2xl mx-auto text-center">
+
+            <!-- Selo superior -->
+            <div class="inline-flex items-center gap-2 bg-sage-100 text-sage-800 text-xs sm:text-sm font-bold px-4 py-1.5 rounded-full mb-5 border border-sage-600/20">
+                <span>👶 Para bebés de 6 a 24 meses</span>
+                <span class="text-sage-600">•</span>
+                <span>100% Moçambique</span>
+            </div>
+
+            <!-- Headline Principal -->
+            <h1 class="text-2xl sm:text-4xl font-extrabold text-gray-900 leading-tight tracking-tight max-w-xl mx-auto">
+                Faz o teu bebé <span class="text-sage-600">comer bem</span>, ganhar peso e crescer forte.
+            </h1>
+
+            <!-- Subheadline -->
+            <p class="text-base sm:text-lg text-gray-700 font-medium mt-2 max-w-md mx-auto mb-7">
+                Sem gastar fortunas em papas industriais.
+            </p>
+
+            <!-- ==================== PLAYER MINI VSL (CLOUDVTURB) ==================== -->
+            <div class="max-w-xl mx-auto mb-7">
+                <div class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-black">
+                    <pitchy-player id="vid-vsl_1798211103229" data-vertical="false" data-poster="https://images.cloudvturb.site/videos/vsl_1798211103229/vmy34humj/poster.jpg" style="display: block; margin: 0 auto; width: 100%;"><div class="cvt-placeholder" style="position: relative; width: 100%; padding: 56.25% 0 0; z-index: 0; background-color: black;"><img class="thumbnail-image" src="https://images.cloudvturb.site/videos/vsl_1798211103229/vmy34humj/poster.jpg" alt="" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block; z-index: 1;"></div></pitchy-player><script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.cloudvturb.site/v1/p/vsl_1798211103229.js"; s.async=!0; document.head.appendChild(s); </script>
+                </div>
+                <p class="text-xs text-gray-500 mt-2.5 flex items-center justify-center gap-1.5">
+                    <svg class="w-4 h-4 text-sage-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                    </svg>
+                    Mais de 1.200 mães em Moçambique já utilizam este guia
+                </p>
+            </div>
+
+            <!-- Botão CTA Principal -->
+            <div class="max-w-md mx-auto">
+                <a href="https://pay.tutora.co.mz/8e43a046375d4695be2ac81127d7bd5f"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   onclick="trackInitiateCheckout(event)"
+                   class="btn-pulse w-full flex flex-col items-center justify-center bg-warm-600 hover:bg-warm-700 text-white font-extrabold text-base sm:text-lg py-4 px-6 rounded-2xl transition-colors">
+                    <span class="tracking-tight">QUERO O GUIA POR 297 MT</span>
+                    <span class="text-xs font-medium text-amber-100 mt-0.5">De <span class="line-through">597 MT</span> por apenas 297 MT • Pagamento único</span>
+                </a>
+                <div class="flex flex-wrap items-center justify-center gap-3 mt-3 text-xs font-semibold text-gray-600">
+                    <span>✅ M-Pesa e e-Mola</span>
+                    <span>✅ Garantia de 7 dias</span>
+                    <span>✅ Acesso imediato</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 3. O QUE VAI ENCONTRAR NO GUIA ==================== -->
+    <section class="py-14 px-4 sm:px-6 bg-white border-y border-orange-100">
+        <div class="max-w-2xl mx-auto">
+            <div class="text-center mb-10">
+                <span class="inline-block bg-sage-100 text-sage-800 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-3">
+                    Conteúdo Completo e Prático
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-black text-gray-900 leading-tight">
+                    O que vai encontrar no Guia <span class="text-sage-600">Papinhas para o teu Bebé</span>
+                </h2>
+                <p class="text-sm sm:text-base text-gray-600 mt-2 max-w-lg mx-auto">
+                    Tudo organizado de forma simples para abrir no telemóvel e preparar refeições saudáveis em poucos minutos.
+                </p>
+            </div>
+
+            <!-- Demonstração Visual do Produto -->
+            <div class="mb-8">
+                <img src="https://i.ibb.co/d0T4L7HM/Papinhas-Saud-veis-Receitas-Naturais.png"
+                     alt="Papinhas Saudáveis e Receitas Naturais"
+                     class="w-full h-auto object-cover rounded-2xl shadow-lg border-4 border-white"
+                     onerror="this.src='https://placehold.co/800x500/E0F0E5/1B4D30?text=Papinhas+Saudaveis+e+Naturais'">
+            </div>
+
+            <div class="space-y-4">
+                <!-- Benefício 1 -->
+                <div class="bg-cream rounded-2xl p-5 shadow-sm border border-sage-100 flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-sage-100 text-sage-700 flex items-center justify-center text-2xl shrink-0">
+                        🥣
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-gray-900 text-lg">35 Receitas Nutritivas e Variadas</h3>
+                        <p class="text-sm text-gray-600 mt-1 leading-relaxed">
+                            Opções completas para pequeno-almoço, almoço, lanches e jantar com ingredientes do mercado moçambicano: batata-doce, abóbora, mandioca, couve, feijão, peixe, frango, banana, papaia e muito mais.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Benefício 2 -->
+                <div class="bg-cream rounded-2xl p-5 shadow-sm border border-sage-100 flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-orange-100 text-warm-600 flex items-center justify-center text-2xl shrink-0">
+                        ⏱️
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-gray-900 text-lg">Preparo Rápido e Passo a Passo</h3>
+                        <p class="text-sm text-gray-600 mt-1 leading-relaxed">
+                            Receitas explicadas de forma directa que ficam prontas em 15 a 20 minutos — ideal para mães com rotina agitada.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Benefício 3 -->
+                <div class="bg-cream rounded-2xl p-5 shadow-sm border border-sage-100 flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-sage-100 text-sage-700 flex items-center justify-center text-2xl shrink-0">
+                        👶
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-gray-900 text-lg">Guia de Texturas por Idade (6 a 24 meses)</h3>
+                        <p class="text-sm text-gray-600 mt-1 leading-relaxed">
+                            Aprende a evoluir dos purés macios aos pedacinhos seguros, respeitando cada fase do crescimento do teu bebé.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Benefício 4 -->
+                <div class="bg-gradient-to-r from-amber-50 to-orange-50 rounded-2xl p-5 shadow-sm border-2 border-dashed border-warm-500/40 flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-warm-500 text-white flex items-center justify-center text-2xl shrink-0">
+                        🎁
+                    </div>
+                    <div>
+                        <span class="text-[11px] font-extrabold uppercase tracking-wider text-warm-700">Bónus Incluído</span>
+                        <h3 class="font-bold text-gray-900 text-lg">Lista de Compras Económica do Mercado</h3>
+                        <p class="text-sm text-gray-700 mt-1 leading-relaxed">
+                            Organiza a semana, poupa nas compras e garante ferro, vitaminas e energia em todas as refeições do teu filho.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. TESTEMUNHOS / PROVA SOCIAL REAL ==================== -->
+    <section class="py-14 px-4 sm:px-6 bg-sage-50 border-b border-sage-100">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-10">
+                <span class="inline-block bg-white text-sage-700 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-3 border border-sage-600/20">
+                    Prova Social Real
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-black text-gray-900">
+                    O que dizem as mães em Moçambique
+                </h2>
+                <p class="text-sm text-gray-600 mt-2">
+                    Resultados reais de mães que já preparam papinhas caseiras e económicas com o nosso guia.
+                </p>
+            </div>
+
+            <div class="grid gap-6 sm:grid-cols-2">
+                <!-- Imagem 1: Print real de WhatsApp -->
+                <figure class="bg-white p-3 rounded-2xl shadow-md border border-sage-100 flex flex-col">
+                    <img src="https://i.ibb.co/LXWcKnVT/Baby-Tasting-Homemade-Pur-e-in-Whats-App-Chat.png"
+                         alt="Testemunho real de mãe no WhatsApp"
+                         class="w-full h-auto object-cover rounded-xl shadow-sm"
+                         onerror="this.src='https://placehold.co/600x600/F2F8F4/1B4D30?text=Testemunho+WhatsApp'">
+                    <figcaption class="text-center text-xs sm:text-sm font-semibold text-gray-700 mt-3 px-2">
+                        💬 Feedback real enviado por uma cliente no WhatsApp
+                    </figcaption>
+                </figure>
+
+                <!-- Imagem 2: Bebé saboreando papinha -->
+                <figure class="bg-white p-3 rounded-2xl shadow-md border border-sage-100 flex flex-col">
+                    <img src="https://i.ibb.co/yrMgcxp/Minha-Cliente-Beb-Saboreando-Papinha.png"
+                         alt="Bebé de cliente saboreando papinha caseira"
+                         class="w-full h-auto object-cover rounded-xl shadow-sm"
+                         onerror="this.src='https://placehold.co/600x600/FFFBF5/EA580C?text=Bebe+Saboreando+Papinha'">
+                    <figcaption class="text-center text-xs sm:text-sm font-semibold text-gray-700 mt-3 px-2">
+                        🥣 Bebé a saborear papinha caseira feita com o guia
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. BLOCO DE OFERTA & GARANTIA ==================== -->
+    <section id="oferta" class="py-16 px-4 sm:px-6 bg-cream">
+        <div class="max-w-lg mx-auto">
+            <div class="bg-white rounded-3xl shadow-2xl border-2 border-sage-600/20 overflow-hidden">
+
+                <!-- Cabeçalho do Card de Oferta -->
+                <div class="bg-sage-700 text-white text-center py-4 px-4">
+                    <p class="text-xs font-bold uppercase tracking-widest text-amber-300">Promoção Exclusiva Moçambique</p>
+                    <h2 class="text-xl sm:text-2xl font-black mt-1">Papinhas para o teu Bebé</h2>
+                </div>
+
+                <div class="p-6 sm:p-8 text-center">
+                    <ul class="text-left space-y-3 text-sm sm:text-base text-gray-700 mb-7">
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-sage-600 font-black mt-0.5">✓</span>
+                            <span><strong>35 Receitas nutritivas e variadas</strong> (6 a 24 meses)</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-sage-600 font-black mt-0.5">✓</span>
+                            <span><strong>Ingredientes 100% locais</strong> (mercado moçambicano)</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-sage-600 font-black mt-0.5">✓</span>
+                            <span><strong>Guia prático de texturas</strong> por fase de idade</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-sage-600 font-black mt-0.5">✓</span>
+                            <span><strong>Bónus:</strong> Lista de compras económica da semana</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-sage-600 font-black mt-0.5">✓</span>
+                            <span><strong>Acesso vitalício</strong> no telemóvel (PDF digital)</span>
+                        </li>
+                    </ul>
+
+                    <!-- Preço Riscado 597 MT -> Promocional 297 MT -->
+                    <div class="bg-sage-50 rounded-2xl p-5 mb-6 border border-sage-100">
+                        <p class="text-sm text-gray-500 font-medium">
+                            Preço normal: <span class="line-through text-red-500 font-bold text-base">597 MT</span>
+                        </p>
+                        <p class="text-xs font-bold uppercase tracking-wider text-sage-700 mt-1">Por apenas</p>
+                        <div class="text-5xl sm:text-6xl font-black text-gray-900 tracking-tight my-1">
+                            297 <span class="text-2xl sm:text-3xl font-extrabold text-sage-700">MT</span>
+                        </div>
+                        <p class="text-xs text-gray-600 font-medium">Pagamento único • Sem mensalidades</p>
+                    </div>
+
+                    <!-- Botão de Compra CTA -->
+                    <a href="https://pay.tutora.co.mz/8e43a046375d4695be2ac81127d7bd5f"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       onclick="trackInitiateCheckout(event)"
+                       class="btn-pulse w-full block text-center bg-warm-600 hover:bg-warm-700 text-white font-black text-lg py-4 px-6 rounded-2xl transition-colors">
+                        SIM, QUERO O GUIA AGORA!
+                    </a>
+
+                    <!-- Selos M-Pesa e e-Mola -->
+                    <div class="mt-5 pt-5 border-t border-gray-100">
+                        <p class="text-[11px] font-semibold text-gray-500 uppercase tracking-wider mb-3">
+                            Pagamento rápido e seguro em Moçambique:
+                        </p>
+                        <div class="flex items-center justify-center gap-3 flex-wrap">
+                            <div class="flex items-center gap-1.5 bg-red-50 border border-red-200 px-3.5 py-2 rounded-xl">
+                                <span class="w-2.5 h-2.5 rounded-full bg-red-600"></span>
+                                <span class="text-xs font-extrabold text-red-700">M-Pesa</span>
+                            </div>
+                            <div class="flex items-center gap-1.5 bg-orange-50 border border-orange-200 px-3.5 py-2 rounded-xl">
+                                <span class="w-2.5 h-2.5 rounded-full bg-orange-500"></span>
+                                <span class="text-xs font-extrabold text-orange-700">e-Mola</span>
+                            </div>
+                            <div class="flex items-center gap-1.5 bg-sage-50 border border-sage-200 px-3.5 py-2 rounded-xl">
+                                <svg class="w-3.5 h-3.5 text-sage-700" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                                </svg>
+                                <span class="text-xs font-bold text-sage-800">Compra Segura</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Garantia de 7 dias -->
+            <div class="mt-8 flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left bg-white p-6 rounded-3xl border border-sage-100 shadow-sm">
+                <div class="w-16 h-16 rounded-full bg-sage-700 text-white flex flex-col items-center justify-center shrink-0 shadow border-4 border-sage-100">
+                    <span class="text-xl font-black leading-none">7</span>
+                    <span class="text-[9px] font-bold uppercase tracking-wider">Dias</span>
+                </div>
+                <div>
+                    <h3 class="text-lg font-black text-gray-900 mb-1">Garantia Incondicional de 7 Dias</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        Testa as receitas com o teu bebé sem risco. Se dentro de 7 dias não ficares satisfeita, devolvemos o teu valor de 297 MT sem complicações.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. FAQ CURTO ==================== -->
+    <section class="py-14 px-4 sm:px-6 bg-white border-t border-orange-100">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-2xl sm:text-3xl font-black text-center text-gray-900 mb-8">
+                Perguntas Frequentes
+            </h2>
+
+            <div class="space-y-3">
+                <details class="bg-cream rounded-2xl border border-gray-200 p-4 sm:p-5 group" open>
+                    <summary class="flex items-center justify-between cursor-pointer font-bold text-gray-900 text-sm sm:text-base">
+                        <span>Como vou receber o guia depois de pagar?</span>
+                        <svg class="faq-chevron w-5 h-5 text-sage-600 transition-transform duration-200 shrink-0 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </summary>
+                    <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                        Assim que o pagamento por M-Pesa ou e-Mola for confirmado, recebes o acesso imediato no teu telemóvel para descarregar o guia em PDF e consultar sempre que quiseres.
+                    </p>
+                </details>
+
+                <details class="bg-cream rounded-2xl border border-gray-200 p-4 sm:p-5 group">
+                    <summary class="flex items-center justify-between cursor-pointer font-bold text-gray-900 text-sm sm:text-base">
+                        <span>E se o meu bebé recusar comida ou só quiser mamar?</span>
+                        <svg class="faq-chevron w-5 h-5 text-sage-600 transition-transform duration-200 shrink-0 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </summary>
+                    <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                        É muito comum na fase de introdução alimentar! O guia traz dicas práticas de como variar sabores, cores e texturas suaves para despertar o interesse do bebé e ajudá-lo a aceitar as refeições naturalmente.
+                    </p>
+                </details>
+
+                <details class="bg-cream rounded-2xl border border-gray-200 p-4 sm:p-5 group">
+                    <summary class="flex items-center justify-between cursor-pointer font-bold text-gray-900 text-sm sm:text-base">
+                        <span>Os ingredientes são fáceis de encontrar em Moçambique?</span>
+                        <svg class="faq-chevron w-5 h-5 text-sage-600 transition-transform duration-200 shrink-0 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </summary>
+                    <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                        Sim! Todas as receitas foram pensadas para a realidade de Moçambique, com alimentos simples que encontras facilmente no mercado ou banca do bairro.
+                    </p>
+                </details>
+
+                <details class="bg-cream rounded-2xl border border-gray-200 p-4 sm:p-5 group">
+                    <summary class="flex items-center justify-between cursor-pointer font-bold text-gray-900 text-sm sm:text-base">
+                        <span>Para que idade do bebé serve o guia?</span>
+                        <svg class="faq-chevron w-5 h-5 text-sage-600 transition-transform duration-200 shrink-0 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </summary>
+                    <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                        O guia é ideal para bebés dos <strong>6 aos 24 meses</strong>, com orientações claras de textura para cada fase do desenvolvimento.
+                    </p>
+                </details>
+
+                <details class="bg-cream rounded-2xl border border-gray-200 p-4 sm:p-5 group">
+                    <summary class="flex items-center justify-between cursor-pointer font-bold text-gray-900 text-sm sm:text-base">
+                        <span>O valor de 297 MT é pagamento único?</span>
+                        <svg class="faq-chevron w-5 h-5 text-sage-600 transition-transform duration-200 shrink-0 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </summary>
+                    <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                        Sim! Pagas apenas uma vez <strong>297 MT</strong> (promoção de 597 MT) e o guia fica teu para sempre.
+                    </p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. RODAPÉ ==================== -->
+    <footer class="bg-sage-800 text-emerald-100 py-8 px-4 text-center text-xs">
+        <div class="max-w-2xl mx-auto space-y-2">
+            <p class="font-bold text-white text-sm">Papinhas para o teu Bebé — Moçambique</p>
+            <p>© 2026 Todos os direitos reservados.</p>
+            <p class="text-emerald-200/70 max-w-md mx-auto pt-1">
+                Este material é informativo e culinário. Não substitui o acompanhamento do pediatra ou nutricionista do teu bebé.
+            </p>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT (META PIXEL) ==================== -->
+    <script>
+        /**
+         * Dispara InitiateCheckout no Meta Pixel antes de abrir o checkout da Tutora
+         */
+        function trackInitiateCheckout() {
+            try {
+                if (typeof fbq === 'function') {
+                    fbq('track', 'InitiateCheckout', {
+                        value: 297.00,
+                        currency: 'MZN'
+                    });
+                }
+            } catch (e) {
+                console.warn('Meta Pixel não carregado:', e);
+            }
+        }
+    </script>
 </body>
 </html>
